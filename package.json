@@ -1,0 +1,18 @@
+{
+  "name": "doan-contact-hygiene-agent",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An autonomous Claude agent that keeps a contact database clean: it dedupes safe duplicates deterministically and uses tool-use to decide the ambiguous cases (merge / keep separate / escalate).",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --env-file=.env src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1",
+    "papaparse": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

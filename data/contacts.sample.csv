@@ -1,0 +1,23 @@
+id,full_name,email,phone,company,street,city,state,zip,updated_at
+1,Bob Smith,Bob@Acme.com,(415) 555-1212,Acme,12 Oak Ave,San Francisco,CA,94110,2025-01-10
+2,bob smith,bob@acme.com,1-415-555-1212,Acme,12 Oak Ave,San Francisco,CA,94110,2025-03-02
+3,Bob Smith,,415.555.1212,Acme,12 Oak Ave,San Francisco,CA,94110,2024-11-20
+4,Jane Doe,jane.doe@home.com,(212) 555-9999,,55 Pine St,New York,NY,10001,2025-02-01
+5,Jane Doe,jane.doe@workmail.com,212-555-9999,,55 Pine St,New York,NY,10001,2025-04-15
+6,Maria Garcia,maria.garcia@mail.com,(305) 555-3030,,7 Bay Rd,Miami,FL,33101,2025-01-05
+7,Maria Garcia,maria.garcia@mail.com,(305) 555-3030,,7 Bay Rd,Miami,FL,33101,2025-01-05
+8,John Lee,john.lee.a@xmail.com,(303) 111-0000,,1 Hill St,Denver,CO,80014,2024-09-01
+9,John Lee,john.lee.b@ymail.com,(303) 222-9999,,9 Lake Dr,Boulder,CO,80301,2025-05-01
+10,Acme Corporation,billing@acmecorp.com,(800) 555-0100,Acme,500 Market St,San Francisco,CA,94105,2024-12-12
+11,Acme Corporation,Billing@AcmeCorp.com,(800) 555-0100,Acme,500 Market Street,San Francisco,CA,94105,2025-06-20
+12,Priya Patel,priya@dev.io,(617) 555-4242,,3 Elm St,Boston,MA,02118,2025-02-10
+13,Priya Patel,priya@dev.io,555-4242,,3 Elm St,Boston,MA,02118,2025-03-22
+14,Sam Wong,sam.wong@co.com,(206) 555-8080,,8 Cedar Ave,Seattle,WA,98101,2025-01-30
+15,Sam Wong,sam.wong@co.com,,,8 Cedar Ave,Seattle,WA,98101,2025-02-28
+16,Jon Lee,jon.lee@startup.co,(303) 111-0000,,1 Hill St,Denver,CO,80014,2025-06-01
+17,Aisha Khan,aisha.khan@k.com,(720) 333-4444,,2 Rose Ln,Aurora,CO,80010,2025-03-11
+18,Liam O'Brien,liam@obrien.ie,(312) 555-1717,,4 Maple Ct,Chicago,IL,60601,2025-04-02
+19,Yuki Tanaka,yuki.tanaka@jp.com,(213) 555-2727,,6 Sunset Blvd,Los Angeles,CA,90028,2025-05-09
+20,Fatima Noor,fatima.noor@mail.com,(469) 555-3838,,10 Birch St,Dallas,TX,75201,2025-02-19
+21,DANIEL CHO,daniel.cho@firm.com,(206) 555-6161,,21 Spruce St,Tacoma,WA,98402,2025-01-15
+22,Daniel Cho,Daniel.Cho@Firm.com,(206) 555-6161,,21 Spruce St,Tacoma,WA,98402,2025-04-28
